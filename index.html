@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sujeet Patel - Fullstack Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="style.css"> -->
+   <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <!-- Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor2"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-text">Sujeet</span>
+        <span class="logo-dot">.</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Landing Section -->
+  <section id="home" class="section hero">
+    <div class="hero-content">
+      <div class="hero-meta">
+        <span class="hero-badge">Fullstack Developer</span>
+        <div class="hero-scroll">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Hi, I'm <span class="gradient-text">Sujeet</span></span>
+        <span class="hero-title-line">Patel</span>
+        <span class="hero-title-line subtitle">I craft beautiful web experiences</span>
+      </h1>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-eye"></i>
+          View Work
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <i class="fas fa-envelope"></i>
+          Contact
+        </a>
+      </div>
+    </div>
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>About Me</h2>
+        <p>Passionate developer creating meaningful digital experiences</p>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-text">
+         <p>I'm a <strong>Fullstack Developer</strong> passionate about building modern, scalable web applications and turning complex problems into intuitive, efficient solutions.</p>
+<p>My core tech stack includes <strong>React</strong>, <strong>Java</strong>, <strong>Spring Boot</strong>, and <strong>PostgreSQL</strong>, and I'm currently strengthening my backend skills by learning <strong>Spring Boot</strong> through hands-on projects.</p>
+          <div class="about-stats">
+            
+            <div class="stat">
+              <span class="stat-number" data-target="8">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="1">0</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image reveal">
+          <div class="image-placeholder">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Skills & Expertise</h2>
+        <p>Technologies I work with</p>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-category">
+          <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <span class="skill-name">React</span>
+              <div class="skill-progress" data-percent="95">
+                <div class="skill-progress-fill"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-progress" data-percent="90">
+                <div class="skill-progress-fill"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <span class="skill-name">Tailwind CSS</span>
+              <div class="skill-progress" data-percent="85">
+                <div class="skill-progress-fill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-bars">
+            <!-- <div class="skill-bar">
+              <span class="skill-name">Node.js</span>
+              <div class="skill-progress" data-percent="88">
+                <div class="skill-progress-fill"></div>
+              </div>
+            </div> -->
+            <div class="skill-bar">
+              <span class="skill-name">Spring Boot</span>
+              <div class="skill-progress" data-percent="92">
+                <div class="skill-progress-fill"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <span class="skill-name">Python</span>
+              <div class="skill-progress" data-percent="80">
+                <div class="skill-progress-fill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Featured Projects</h2>
+        <p>Some of my recent work</p>
+      </div>
+      
+      <!-- Project Filters -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+      </div>
+
+      <div class="projects-grid reveal">
+        <div class="project-card" data-category="fullstack">
+          <div class="project-image">
+            <i class="fas fa-palette"></i>
+          </div>
+          <div class="project-content">
+            <h3>Fine Arts Showcase</h3>
+            <p>A full-stack Fine Arts website designed to showcase and manage creative artworks through an interactive and visually engaging platform. It features dynamic art listings, smooth navigation, and secure data handling to provide a seamless experience for exploring and managing art collections.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057" target="_blank" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://fineartsproject.netlify.app/" target="_blank" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="frontend">
+          <div class="project-image">
+           <i class="fas fa-shopping-cart"></i>
+          </div>
+          <div class="project-content">
+            <h3>Ecommerce website</h3>
+            <p>A responsive eCommerce website designed as a static page with a modern and user-friendly interface. It features product listings, category sections, and intuitive navigation to provide a smooth browsing experience across different devices.
+</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/finearts-frontend" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://ecommercelitefake.netlify.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="frontend">
+          <div class="project-image">
+             <i class="fas fa-palette"></i>
+          </div>
+          <div class="project-content">
+            <h3>Fine Arts Website Landing Page</h3>
+            <p>A visually appealing Fine Arts landing page designed to showcase artwork in an elegant and engaging way. It features a clean layout, intuitive navigation, and artistic presentation elements to create an immersive experience for visitors exploring creative collections.
+.
+</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/FINE-ARTS-Landing-page" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://sonifinearts.netlify.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="frontend">
+          <div class="project-image">
+             <i class="fas fa-gamepad"></i>
+          </div>
+          <div class="project-content">
+            <h3>TIC TAC TOE</h3>
+            <p>A fun and interactive Tic Tac Toe game designed to provide an engaging gameplay experience with a clean and responsive interface. It allows two players to play seamlessly with real-time move updates, win detection, and smooth game flow.
+
+
+</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/FINE-ARTS-Landing-page" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://tictacverse.netlify.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="frontend">
+          <div class="project-image">
+             <i class="fas fa-gamepad"></i>
+          </div>
+          <div class="project-content">
+            <h3>Rock Paper Scissors Game</h3>
+            <p>A fun and interactive Rock Paper Scissors game designed to provide an engaging gameplay experience with simple user interactions. It features real-time result updates, score tracking, and a responsive interface that makes the game enjoyable across different devices.
+</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/FINE-ARTS-Landing-page" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://letsplayrpsgame.netlify.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+         <div class="project-card" data-category="frontend">
+          <div class="project-image">
+             <i class="fas fa-cloud-sun"></i>
+          </div>
+          <div class="project-content">
+            <h3>Weather App</h3>
+            <p>A responsive weather app designed to provide real-time weather updates through a clean and user-friendly interface. It displays essential weather details like temperature, conditions, and forecasts, making it easy for users to check weather information quickly and efficiently.
+
+</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/FINE-ARTS-Landing-page" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://mausamfinder.netlify.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+          <div class="project-card" data-category="frontend">
+          <div class="project-image">
+            <i class="fas fa-exchange-alt"></i>
+          </div>
+          <div class="project-content">
+            <h3>Currency ConverterApp</h3>
+            <p>A responsive Currency Converter website designed to provide quick and accurate currency conversions through a clean and user-friendly interface. It features real-time value conversion, intuitive input controls, and a seamless experience for users converting currencies efficiently.
+
+
+</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/FINE-ARTS-Landing-page" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://currencyconverterlite.netlify.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend">
+          <div class="project-image">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="project-content">
+            <h3>REST API Service for Fine Arts Website</h3>
+            <p>A robust REST API service designed to manage artworks, categories, and user interactions for a Fine Arts platform. It provides secure and efficient data handling, enabling seamless communication between the frontend and backend for managing art collections and related operations.
+</p>
+            <div class="project-tags">
+              <span class="tag">Spring Boot</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Cloudinary</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sujeet8057/finearts-backend" class="link-icon"><i class="fab fa-github"></i></a>
+              <a href="https://finearts-backend-production.up.railway.app/" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Let's Talk</h2>
+        <p>Get in touch for collaborations or opportunities</p>
+      </div>
+      <div class="contact-content reveal">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <a href="mailto:sujeetpatel0110@gmail.com">sujeetpatel0110@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fab fa-github"></i>
+            </div>
+            <div class="contact-details">
+              <h4>GitHub</h4>
+              <a href="https://github.com/sujeet8057" target="_blank">https://github.com/sujeet8057</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fab fa-linkedin"></i>
+            </div>
+            <div class="contact-details">
+              <h4>LinkedIn</h4>
+              <a href="#">https://www.linkedin.com/in/sujeet-patel-ab9a882b2/</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            Send Message
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
