@@ -1,17 +1,4 @@
-/* ============================================
-   SONI FINEARTS — Rewritten CSS
-   Color Palette extracted from site:
-   - Deep Forest Green (bg):   #1e2a22
-   - Dark Charcoal Green:      #252e27
-   - Card Surface:             #2c3830
-   - Primary Green Accent:     #4a7c5f
-   - Bright Green (CTA/btn):   #3d9e6b
-   - Text Primary (cream):     #f0ede6
-   - Text Secondary:           #c8c4b8
-   - Text Muted:               #8a8a7a
-   - Border:                   rgba(74, 124, 95, 0.25)
-   - Gold Accent:              #c9a84c
-============================================ */
+
 
 :root {
   --primary:        #3d9e6b;
